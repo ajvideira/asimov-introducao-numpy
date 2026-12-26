@@ -1,4 +1,4 @@
 scikit-image
 numpy
 scipy
-opencv-python
+opencv-contrib-python>=5,<6
