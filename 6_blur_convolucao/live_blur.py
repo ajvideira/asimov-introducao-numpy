@@ -18,6 +18,8 @@ if face_cascade.empty():
 video_capture = cv2.VideoCapture(1)
 
 kernel = generate_kernel(kernel_size = 5, sigma = 5)
+kernel_sum = kernel.sum()
+kernel = kernel / kernel_sum
 
 while True:
     ret, frame = video_capture.read()
